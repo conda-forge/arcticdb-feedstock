@@ -1,5 +1,5 @@
 {% set name = "arcticdb" %}
-{% set version = "7.0.0" %}
+{% set version = "7.1.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/man-group/ArcticDB/archive/refs/tags/v{{ version }}.tar.gz
-    sha256: 955d099cdca3cefd706d5bb2222bafe4c6ea86c422ea8682f7ea0c763e8d1640
+    sha256: 9c89ccb5459bc7251077907bb9f0ec00bb0cb8fbad7ad31b68b717d849728572
 
   # LMDB 0.9.35 source — required to build a patched static library (CVE-2019-16224..16228).
   # These CVE fixes were never upstreamed to the OpenLDAP LMDB project so the
@@ -73,8 +73,9 @@ requirements:
     - pcre2
     - gflags
     - msgpack-c
-    # pyarrow (a test dependency) only has libarrow builds compatible with libprotobuf <7
-    # up to aws-sdk-cpp 1.11.833, azure-core-cpp 1.16.3 and azure-storage-blobs-cpp 12.18.0
+    # pyarrow (a test dependency) only has libarrow builds compatible with libabseil 20260526
+    # and lz4-c 1.10 / snappy <1.3 up to aws-sdk-cpp 1.11.833, azure-core-cpp 1.16.3 and
+    # azure-storage-blobs-cpp 12.18.0
     - aws-sdk-cpp <=1.11.833
     - azure-core-cpp <=1.16.3
     - azure-identity-cpp
@@ -136,7 +137,8 @@ test:
     - future
     - mock
     - boto3
-    - moto
+    - moto <5.2.6
+    - werkzeug <4
     - flask  # Used by moto
     - flask-cors
     - hypothesis <6.73

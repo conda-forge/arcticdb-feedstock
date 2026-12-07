@@ -33,7 +33,7 @@ libabseil:
 libboost_devel:
 - '1.88'
 libevent:
-- 2.1.12
+- 2.1.13
 liblzma_devel:
 - '5'
 libprotobuf:

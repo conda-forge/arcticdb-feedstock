@@ -27,7 +27,7 @@ libabseil:
 libboost_devel:
 - '1.88'
 libevent:
-- 2.1.12
+- 2.1.13
 liblzma_devel:
 - '5'
 libprotobuf:
@@ -57,4 +57,4 @@ target_platform:
 xxhash:
 - 0.8.2
 zstd:
-- '1.5'
+- '1.6'

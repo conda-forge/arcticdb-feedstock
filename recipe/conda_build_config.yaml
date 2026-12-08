@@ -13,3 +13,8 @@ xxhash:
 # libmongoc is rebuilt for snappy 1.3.
 lz4_c:
   - "1.10"
+# folly 2025.04.14.00 builds for libevent 2.1.13 all require lz4-c 1.11 and
+# snappy >=1.3.1, so they hit the same libmongoc conflict. Remove together
+# with the lz4_c pin.
+libevent:
+  - "2.1.12"

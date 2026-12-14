@@ -1,5 +1,5 @@
 {% set name = "arcticdb" %}
-{% set version = "7.2.0" %}
+{% set version = "7.3.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/man-group/ArcticDB/archive/refs/tags/v{{ version }}.tar.gz
-    sha256: c96f60e0f0b3b8dd07cf7bed9459a6869195b4d91a21e0fda7c7be712b65a9ac
+    sha256: 4136186c33b57e3cb196d3377c3a5bb7641063912d5ebca4523a5cf05621e8c0
 
   # LMDB 0.9.35 source — required to build a patched static library (CVE-2019-16224..16228).
   # These CVE fixes were never upstreamed to the OpenLDAP LMDB project so the

@@ -33,7 +33,7 @@ libabseil:
 libboost_devel:
 - '1.88'
 libevent:
-- 2.1.12
+- 2.1.13
 liblzma_devel:
 - '5'
 libprotobuf:
@@ -66,4 +66,4 @@ zip_keys:
 - - c_compiler_version
   - cxx_compiler_version
 zstd:
-- '1.5'
+- '1.6'

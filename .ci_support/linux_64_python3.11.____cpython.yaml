@@ -31,7 +31,7 @@ glog:
 libabseil:
 - '20260526'
 libboost_devel:
-- '1.88'
+- '1.90'
 libevent:
 - 2.1.12
 liblzma_devel:
